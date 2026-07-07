@@ -5,6 +5,142 @@
 	(uuid "3714be4d-eeee-4d54-996b-90c4a5de3c6b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint_Probe"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 1.651 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Probe"
+				(at 1.651 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point (alternative probe-style design)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Probe_0_1"
+				(polyline
+					(pts
+						(xy 1.27 0.762) (xy 0 0) (xy 0.762 1.27) (xy 1.27 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 0.635) (xy 0.635 1.397) (xy 2.413 3.175) (xy 3.175 2.413) (xy 1.397 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TestPoint_Probe_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1666,6 +1802,143 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "tinynav:R_Shunt_WSL2512_R050"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0R05"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "tinynav:R_Shunt_2512_Kelvin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/30100/wsl.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "50 mOhm 1% 1W current-sense shunt, 2-terminal metal strip (Vishay WSL2512R0500FEA). Kelvin-sensed by PCB layout: route force from outer pad edges, sense from inner edges."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "WSL2512R0500FEA"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R shunt current sense resistor kelvin 50m 0.05"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Shunt_WSL2512_R050_0_1"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Shunt_WSL2512_R050_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "tinynav:TSC101CILT"
 			(pin_names
 				(offset 0.254)
@@ -1945,8 +2218,8 @@
 		(uuid "7e944fe5-2ad1-43cf-adac-893055247f80")
 	)
 	(rectangle
-		(start 99.06 69.85)
-		(end 186.69 115.57)
+		(start 97.79 69.85)
+		(end 185.42 115.57)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1985,8 +2258,8 @@
 		(uuid "e285b9f0-c204-4e42-8f63-428c15a81ba3")
 	)
 	(rectangle
-		(start 81.28 119.126)
-		(end 123.19 133.35)
+		(start 78.74 119.126)
+		(end 113.03 130.81)
 		(stroke
 			(width 0)
 			(type dash)
@@ -2088,6 +2361,18 @@
 		(uuid "24f15c48-5606-4ae0-b630-88884c59896b")
 	)
 	(junction
+		(at 49.53 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26be34a8-f8c6-4de2-b8f2-05dc1ad411b0")
+	)
+	(junction
+		(at 106.68 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e2adb3d-2314-4d9e-9f87-33d483e9808e")
+	)
+	(junction
 		(at 54.61 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2100,16 +2385,22 @@
 		(uuid "37af6945-4205-4e50-a28b-d32e134aa57d")
 	)
 	(junction
-		(at 106.68 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d0de80f-568d-4f2d-91ee-59b79410701c")
-	)
-	(junction
 		(at 69.85 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b10a02d-03dc-4d6c-abb1-0c63be7f700b")
+	)
+	(junction
+		(at 88.9 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67a31a7d-16bf-475b-98a6-6988a39c8e7c")
+	)
+	(junction
+		(at 39.37 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72fef5d2-014a-4e5d-b767-4c8cba456235")
 	)
 	(junction
 		(at 54.61 119.38)
@@ -2124,16 +2415,28 @@
 		(uuid "8667b84a-f22d-4658-bda6-302d9f3c5dff")
 	)
 	(junction
-		(at 88.9 104.14)
+		(at 54.61 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "86ae8732-63ab-4ec1-8acf-d0a119bd8ce8")
+		(uuid "a9c24c31-5dbe-4376-ae80-8b7452a28726")
 	)
 	(junction
 		(at 187.96 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b3cbaf8b-0d72-444f-b710-8a511afe6fc9")
+	)
+	(junction
+		(at 44.45 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7d61b46-e32d-43d2-a47e-ed05f1e3e502")
+	)
+	(junction
+		(at 106.68 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1645e21-a055-4873-8c35-9f4179e08b77")
 	)
 	(junction
 		(at 113.03 86.36)
@@ -2146,12 +2449,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd62e8ea-f972-4475-b220-b6042cdb3b5c")
-	)
-	(junction
-		(at 54.61 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e11aa165-7760-44c1-9ce6-0943b624455c")
 	)
 	(junction
 		(at 158.75 95.25)
@@ -2171,6 +2468,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 97.79) (xy 170.18 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09b01616-cbc5-49ab-9000-4d8175c0c646")
+	)
+	(wire
+		(pts
+			(xy 49.53 96.52) (xy 59.69 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb3adbf-14ef-4f9f-b747-0658c2e2b24a")
+	)
+	(wire
+		(pts
 			(xy 158.75 106.68) (xy 154.94 106.68)
 		)
 		(stroke
@@ -2178,6 +2495,16 @@
 			(type default)
 		)
 		(uuid "139e9c80-68f9-4004-8c52-7a0272bff360")
+	)
+	(wire
+		(pts
+			(xy 177.8 97.79) (xy 170.18 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14aa2ccd-766e-4a8b-b7ed-bcdbd81725ec")
 	)
 	(polyline
 		(pts
@@ -2209,6 +2536,16 @@
 			(type default)
 		)
 		(uuid "20b00c8f-3993-4f0c-abf5-f855b06c22b6")
+	)
+	(wire
+		(pts
+			(xy 106.68 104.14) (xy 106.68 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27be4154-4b86-4c59-862c-507a6841c7cd")
 	)
 	(wire
 		(pts
@@ -2272,6 +2609,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 88.9) (xy 39.37 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35897efa-d50e-4cc0-9063-af192e5ba902")
+	)
+	(wire
+		(pts
 			(xy 93.98 125.73) (xy 90.17 125.73)
 		)
 		(stroke
@@ -2292,13 +2639,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 85.09) (xy 54.61 88.9)
+			(xy 49.53 110.49) (xy 49.53 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "399da485-64ff-400c-ad12-687b080e9188")
+		(uuid "3c95e62f-ce88-4c48-bc10-d68007a91cdb")
 	)
 	(wire
 		(pts
@@ -2342,16 +2689,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 104.14) (xy 106.68 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e97917c-0852-47e6-852c-71df80f81c23")
-	)
-	(wire
-		(pts
 			(xy 110.49 100.33) (xy 114.3 100.33)
 		)
 		(stroke
@@ -2372,13 +2709,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 91.44) (xy 106.68 93.98)
+			(xy 44.45 93.98) (xy 59.69 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "65616cea-083f-45c0-b975-90902b2a8415")
+		(uuid "6a08896b-2f36-4f4d-a735-bfc5b3d0a617")
 	)
 	(wire
 		(pts
@@ -2402,7 +2739,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 88.9) (xy 54.61 88.9)
+			(xy 36.83 88.9) (xy 39.37 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2482,6 +2819,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 85.09) (xy 54.61 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c108927-9b69-4dfb-adaa-ecf31d008f56")
+	)
+	(wire
+		(pts
 			(xy 110.49 100.33) (xy 110.49 104.14)
 		)
 		(stroke
@@ -2522,33 +2869,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 101.6) (xy 106.68 104.14)
+			(xy 179.07 102.87) (xy 177.8 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ab196467-e00c-45bb-a6e8-4b44cef3c80c")
-	)
-	(wire
-		(pts
-			(xy 110.49 104.14) (xy 106.68 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab28df91-43e6-44a4-bcd1-b97e84fa2d53")
-	)
-	(wire
-		(pts
-			(xy 88.9 104.14) (xy 106.68 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac28e17f-6d1a-4faf-8044-572f94bd1871")
+		(uuid "ad00f9a9-42c3-4102-998d-107fd30a652f")
 	)
 	(wire
 		(pts
@@ -2559,6 +2886,16 @@
 			(type default)
 		)
 		(uuid "b6166366-14b5-4538-9bb7-5e3986c50af8")
+	)
+	(wire
+		(pts
+			(xy 106.68 102.87) (xy 106.68 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb872ea0-d1ce-4033-b6f4-a73937604c0e")
 	)
 	(wire
 		(pts
@@ -2643,7 +2980,17 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 96.52) (xy 59.69 96.52)
+			(xy 44.45 93.98) (xy 44.45 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccfe7ad5-cf49-484e-826c-8c8f91e79828")
+	)
+	(wire
+		(pts
+			(xy 36.83 96.52) (xy 49.53 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2663,6 +3010,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 102.87) (xy 177.8 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f7a156-74d9-479e-95be-11d043a50fc1")
+	)
+	(wire
+		(pts
 			(xy 110.49 91.44) (xy 110.49 97.79)
 		)
 		(stroke
@@ -2673,7 +3030,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 93.98) (xy 59.69 93.98)
+			(xy 36.83 93.98) (xy 44.45 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2710,6 +3067,46 @@
 			(type default)
 		)
 		(uuid "dc64f8f9-bd74-4885-baf8-67e744e862c8")
+	)
+	(wire
+		(pts
+			(xy 88.9 104.14) (xy 106.68 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcbaa4a0-4d35-4fd0-b433-2f9b79b59caa")
+	)
+	(wire
+		(pts
+			(xy 39.37 88.9) (xy 54.61 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd155bf7-1725-4684-9bd1-3309b0fd7403")
+	)
+	(wire
+		(pts
+			(xy 106.68 91.44) (xy 106.68 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd86a5a5-17e1-4777-957c-0a6385c1f023")
+	)
+	(wire
+		(pts
+			(xy 106.68 104.14) (xy 110.49 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd88b7f0-7d40-4860-92fa-fd84636f422b")
 	)
 	(wire
 		(pts
@@ -2784,13 +3181,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 125.73) (xy 137.16 125.73)
+			(xy 101.6 125.73) (xy 106.68 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ebd32f53-801b-449e-b9cd-db7fbcc1985b")
+	)
+	(wire
+		(pts
+			(xy 199.39 124.46) (xy 199.39 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec971125-3144-4f2a-9841-b8f53e4362dc")
 	)
 	(wire
 		(pts
@@ -2811,6 +3218,16 @@
 			(type default)
 		)
 		(uuid "f1505440-4436-423e-99be-01483a831357")
+	)
+	(wire
+		(pts
+			(xy 106.68 125.73) (xy 137.16 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f534b170-efe3-45c6-82cb-fbcd0b264fac")
 	)
 	(polyline
 		(pts
@@ -2857,9 +3274,29 @@
 			"AABJRU5ErkJggg=="
 		)
 	)
+	(label "Shunt N"
+		(at 97.79 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9dbb2505-81fb-4392-8520-66d3ab360af1")
+	)
+	(label "Shunt P"
+		(at 97.79 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2886560-20a0-45bc-b03c-d4b0afa52edb")
+	)
 	(hierarchical_label "SDA"
 		(shape bidirectional)
-		(at 48.26 96.52 180)
+		(at 36.83 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2914,7 +3351,7 @@
 	)
 	(hierarchical_label "N_ALERT"
 		(shape output)
-		(at 48.26 88.9 180)
+		(at 36.83 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2925,7 +3362,7 @@
 	)
 	(hierarchical_label "SCL"
 		(shape input)
-		(at 48.26 93.98 180)
+		(at 36.83 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4336,86 +4773,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 106.68 97.79 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "753fb4f6-c283-4ced-bee4-34bb4e95e3bb")
-		(property "Reference" "R2"
-			(at 102.108 96.266 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.05"
-			(at 102.87 98.044 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 104.902 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 106.68 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0df9df98-d603-403a-abc3-d0e98559b4a4")
-		)
-		(pin "2"
-			(uuid "b14ba341-eef0-4c93-a91f-001b7519f303")
-		)
-		(instances
-			(project "PWM_brake_sense"
-				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 54.61 74.93 0)
 		(unit 1)
@@ -4568,6 +4925,255 @@
 			(project "PWM_brake_sense"
 				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 39.37 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2c25707-1303-49d5-8f53-b11b8eee561c")
+		(property "Reference" "TP3"
+			(at 37.592 112.522 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 39.624 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 44.45 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative probe-style design)"
+			(at 39.37 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "098fe52a-969c-4e66-b1ab-9a42f0627cab")
+		)
+		(instances
+			(project "PWM_brake_sense"
+				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tinynav:R_Shunt_WSL2512_R050")
+		(at 106.68 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a45684eb-deef-4402-9963-b1e249ec1733")
+		(property "Reference" "R2"
+			(at 102.87 97.028 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.05"
+			(at 104.648 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+			(at 106.68 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/30100/wsl.pdf"
+			(at 106.68 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50 mOhm 1% 1W current-sense shunt, 2-terminal metal strip (Vishay WSL2512R0500FEA). Kelvin-sensed by PCB layout: route force from outer pad edges, sense from inner edges."
+			(at 106.68 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WSL2512R0500FEA"
+			(at 111.76 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1ec576c1-717a-4c84-974a-8669c8d2e0cb")
+		)
+		(pin "1"
+			(uuid "356f53fa-5c3f-43fd-9f54-74fa969a5260")
+		)
+		(instances
+			(project "PWM_brake_sense"
+				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 179.07 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afbc4266-66bb-4fd4-b7ad-76185d08120d")
+		(property "Reference" "TP6"
+			(at 178.054 104.902 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 167.64 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 184.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative probe-style design)"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d478a3bc-9eaf-4451-9ebe-c87890923b8c")
+		)
+		(instances
+			(project "PWM_brake_sense"
+				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -4731,6 +5337,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 44.45 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d53e0494-16eb-42dc-a9f8-ce60e933a698")
+		(property "Reference" "TP4"
+			(at 43.688 112.522 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 33.02 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative probe-style design)"
+			(at 44.45 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4edceb99-4454-464f-b322-19936a41fde7")
+		)
+		(instances
+			(project "PWM_brake_sense"
+				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 49.53 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dcf659e7-4192-4e77-8d18-31114d62a5a7")
+		(property "Reference" "TP5"
+			(at 48.514 112.522 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 38.1 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 54.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative probe-style design)"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9d74cb7-d936-4338-ab9c-791a55a6bf07")
+		)
+		(instances
+			(project "PWM_brake_sense"
+				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 113.03 83.82 0)
 		(mirror y)
@@ -4804,6 +5568,85 @@
 			(project "PWM_brake_sense"
 				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 199.39 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff8c20bd-b703-4fba-887a-20e0793f32d2")
+		(property "Reference" "TP7"
+			(at 198.374 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 187.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 204.47 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative probe-style design)"
+			(at 199.39 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd8e9bfc-ba4a-4469-8340-2516c43127fa")
+		)
+		(instances
+			(project "PWM_brake_sense"
+				(path "/bb618a73-9311-4832-8cf1-c26f2a498efa/0baf7377-b255-4f5f-885f-2477466735c9"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
