@@ -2185,7 +2185,7 @@
 		)
 		(uuid "fc6639c5-595b-45d3-8c1c-a7dfedb33cd4")
 	)
-	(hierarchical_label "VEHICLE_24V"
+	(hierarchical_label "VBAT_RAW"
 		(shape input)
 		(at 93.98 96.52 180)
 		(effects
@@ -2392,7 +2392,7 @@
 				)
 			)
 		)
-		(property "Value" "+24V"
+		(property "Value" "VBAT"
 			(at 109.22 57.658 0)
 			(show_name no)
 			(do_not_autoplace no)
