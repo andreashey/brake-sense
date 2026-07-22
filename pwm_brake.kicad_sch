@@ -296,6 +296,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -419,171 +585,6 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Diode:ESD5Zxx"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESD5Zxx"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SOD-523"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "ESD Protection Diode, SOD-523"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "esd tvs unidirectional diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D?SOD?523*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESD5Zxx_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESD5Zxx_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2420,6 +2421,12 @@
 		(uuid "b7d61b46-e32d-43d2-a47e-ed05f1e3e502")
 	)
 	(junction
+		(at 170.18 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdd8127e-d50f-4ecc-8e56-0304f4071f18")
+	)
+	(junction
 		(at 106.68 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2436,12 +2443,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd62e8ea-f972-4475-b220-b6042cdb3b5c")
-	)
-	(junction
-		(at 158.75 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e1e9ff9b-86bc-4a93-9655-a5bed3f41a5b")
 	)
 	(wire
 		(pts
@@ -2475,7 +2476,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 106.68) (xy 154.94 106.68)
+			(xy 154.94 106.68) (xy 170.18 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2616,6 +2617,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 97.79) (xy 170.18 98.425)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a1aab5-8746-4085-8e90-4e7459b47ad1")
+	)
+	(wire
+		(pts
 			(xy 113.03 95.25) (xy 114.3 95.25)
 		)
 		(stroke
@@ -2686,6 +2697,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 106.045) (xy 170.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58339f5e-7476-4c33-9224-477f8c8f070d")
+	)
+	(wire
+		(pts
 			(xy 196.85 74.93) (xy 187.96 74.93)
 		)
 		(stroke
@@ -2746,16 +2767,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 97.79) (xy 158.75 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88c31321-0f07-4bc3-be86-edea6d031c75")
-	)
-	(wire
-		(pts
 			(xy 110.49 91.44) (xy 106.68 91.44)
 		)
 		(stroke
@@ -2796,16 +2807,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 95.25) (xy 158.75 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97403dff-0aa1-4ed6-ba98-fde1f5cc99fa")
-	)
-	(wire
-		(pts
 			(xy 54.61 85.09) (xy 54.61 88.9)
 		)
 		(stroke
@@ -2843,16 +2844,6 @@
 			(type default)
 		)
 		(uuid "a5ff7374-ac01-4a5b-b8a1-8af41952a868")
-	)
-	(wire
-		(pts
-			(xy 158.75 105.41) (xy 158.75 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6052038-eacb-4ef5-9cc2-6f90da10ac33")
 	)
 	(wire
 		(pts
@@ -3198,7 +3189,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 95.25) (xy 158.75 95.25)
+			(xy 154.94 95.25) (xy 161.29 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3844,7 +3835,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "48bf08d2-b3c1-493b-83cc-2e1d34f056cb")
 		(property "Reference" "#PWR052"
 			(at 93.98 125.73 0)
@@ -3857,15 +3847,14 @@
 				)
 			)
 		)
-		(property "Value" "+24V"
-			(at 86.36 125.7299 90)
+		(property "Value" "VBAT"
+			(at 84.455 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -4677,8 +4666,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:ESD5Zxx")
-		(at 158.75 101.6 270)
+		(lib_id "Device:D_TVS")
+		(at 170.18 102.235 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4686,32 +4675,19 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "92687111-04d8-4e01-8053-ea807074b076")
+		(uuid "898c5543-8edb-45af-a18f-2302d6683b34")
 		(property "Reference" "D11"
-			(at 161.29 100.3299 90)
+			(at 173.355 102.235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "ESD9L3.3ST5G"
-			(at 161.29 102.8699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-923"
-			(at 154.305 101.6 0)
+		(property "Value" "STS321033B401"
+			(at 173.355 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,8 +4697,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd9l-d.pdf"
-			(at 158.75 101.6 0)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 170.18 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4732,8 +4708,19 @@
 				)
 			)
 		)
-		(property "Description" "ESD Protection Diode"
-			(at 158.75 101.6 0)
+		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-sts321xxxbxx1-tvs-diode-esd-suppressor-data-sheet.pdf"
+			(at 170.18 102.235 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 170.18 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4744,10 +4731,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "77de5d77-370f-4505-8464-092901bed782")
+			(uuid "30cef188-d5f9-4295-a624-eb613709bec7")
 		)
 		(pin "2"
-			(uuid "d9031216-f0d3-45ef-950f-8cf9a42cd0d8")
+			(uuid "a173038d-8379-41e9-96dd-624047772979")
 		)
 		(instances
 			(project "PWM_brake_sense"

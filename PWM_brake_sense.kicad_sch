@@ -3089,16 +3089,16 @@
 		(uuid "33ad8d22-a9e4-4cac-8bc4-3e52656a572d")
 	)
 	(junction
+		(at 83.82 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5155cfd0-3e18-4a4e-83ec-65213606802c")
+	)
+	(junction
 		(at 63.5 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dba9459-de61-44c4-8108-1027516ac814")
-	)
-	(junction
-		(at 92.71 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7adbc979-5ca0-402a-90b4-252851f6464a")
 	)
 	(junction
 		(at 83.82 123.19)
@@ -3368,7 +3368,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 123.19) (xy 92.71 123.19)
+			(xy 83.82 123.19) (xy 95.885 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3438,7 +3438,17 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 119.38) (xy 92.71 120.65)
+			(xy 83.82 120.65) (xy 107.95 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3822d97a-665b-49a8-9ebc-1c610ffd0741")
+	)
+	(wire
+		(pts
+			(xy 83.82 119.38) (xy 83.82 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3478,7 +3488,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 120.65) (xy 92.71 120.65)
+			(xy 55.88 120.65) (xy 83.82 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3548,7 +3558,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 123.19) (xy 92.71 129.54)
+			(xy 95.885 123.19) (xy 95.885 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3565,16 +3575,6 @@
 			(type default)
 		)
 		(uuid "6cc91ad3-1983-4a37-bd83-bc8bd8a3cded")
-	)
-	(wire
-		(pts
-			(xy 92.71 120.65) (xy 107.95 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d54a4a3-e382-4df4-814b-aae8a7a99c9f")
 	)
 	(wire
 		(pts
@@ -3826,7 +3826,7 @@
 		)
 		(uuid "fe5af52b-84bd-47a6-984f-441676842a13")
 	)
-	(label "VEHICLE_24V"
+	(label "VBAT_RAW"
 		(at 57.15 120.65 0)
 		(effects
 			(font
@@ -4099,7 +4099,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 92.71 119.38 0)
+		(at 83.82 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4110,7 +4110,7 @@
 		(fields_autoplaced yes)
 		(uuid "3b66f390-5437-4185-ae75-c0595b8d1c88")
 		(property "Reference" "#FLG01"
-			(at 92.71 117.475 0)
+			(at 83.82 117.475 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,7 +4121,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 92.71 114.3 0)
+			(at 83.82 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4131,7 +4131,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 119.38 0)
+			(at 83.82 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4142,7 +4142,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 119.38 0)
+			(at 83.82 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4153,7 +4153,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 92.71 119.38 0)
+			(at 83.82 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,7 +4779,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 92.71 129.54 0)
+		(at 95.885 129.54 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4790,7 +4790,7 @@
 		(dnp no)
 		(uuid "6ce258d3-c7f9-49d5-8d3b-c12cd52f48d9")
 		(property "Reference" "#PWR067"
-			(at 92.71 135.89 0)
+			(at 95.885 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4801,7 +4801,7 @@
 			)
 		)
 		(property "Value" "GND_FRAME"
-			(at 92.71 133.604 0)
+			(at 95.885 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4811,7 +4811,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 129.54 0)
+			(at 95.885 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4822,7 +4822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 129.54 0)
+			(at 95.885 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,7 +4833,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 92.71 129.54 0)
+			(at 95.885 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6553,9 +6553,9 @@
 				(justify left top)
 			)
 		)
-		(pin "VEHICLE_24V" input
+		(pin "VBAT_RAW" input
 			(at 107.95 120.65 180)
-			(uuid "0eb8c7b4-7626-4c4d-bbe3-30768dab41d0")
+			(uuid "ba925afa-666c-4ffa-b4f6-e82aeea79b93")
 			(effects
 				(font
 					(size 1.27 1.27)
