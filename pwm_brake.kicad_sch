@@ -2373,6 +2373,12 @@
 		(uuid "37af6945-4205-4e50-a28b-d32e134aa57d")
 	)
 	(junction
+		(at 170.18 90.805)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47988bcb-672c-49fc-a4f8-99001a978ea4")
+	)
+	(junction
 		(at 69.85 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2421,12 +2427,6 @@
 		(uuid "b7d61b46-e32d-43d2-a47e-ed05f1e3e502")
 	)
 	(junction
-		(at 170.18 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bdd8127e-d50f-4ecc-8e56-0304f4071f18")
-	)
-	(junction
 		(at 106.68 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2456,7 +2456,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 97.79) (xy 170.18 95.25)
+			(xy 170.18 95.25) (xy 170.18 98.425)
 		)
 		(stroke
 			(width 0)
@@ -2483,16 +2483,6 @@
 			(type default)
 		)
 		(uuid "139e9c80-68f9-4004-8c52-7a0272bff360")
-	)
-	(wire
-		(pts
-			(xy 177.8 97.79) (xy 170.18 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14aa2ccd-766e-4a8b-b7ed-bcdbd81725ec")
 	)
 	(polyline
 		(pts
@@ -2614,16 +2604,6 @@
 			(type default)
 		)
 		(uuid "373c8b92-b879-4370-8c7c-aab12a9e4c3a")
-	)
-	(wire
-		(pts
-			(xy 170.18 97.79) (xy 170.18 98.425)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37a1aab5-8746-4085-8e90-4e7459b47ad1")
 	)
 	(wire
 		(pts
@@ -2767,6 +2747,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 90.805) (xy 170.18 89.535)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9075558a-1146-48ad-806e-bbf3e2dc4789")
+	)
+	(wire
+		(pts
 			(xy 110.49 91.44) (xy 106.68 91.44)
 		)
 		(stroke
@@ -2847,16 +2837,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 102.87) (xy 177.8 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad00f9a9-42c3-4102-998d-107fd30a652f")
-	)
-	(wire
-		(pts
 			(xy 54.61 104.14) (xy 59.69 104.14)
 		)
 		(stroke
@@ -2925,6 +2905,16 @@
 		)
 		(uuid "c277d429-1b6e-42f7-8993-d8069cf5f88b")
 	)
+	(wire
+		(pts
+			(xy 170.18 90.805) (xy 175.895 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4772a0c-fae5-4dbe-8073-cc7e7fb31009")
+	)
 	(polyline
 		(pts
 			(xy 187.96 63.5) (xy 187.96 74.93)
@@ -2988,16 +2978,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 102.87) (xy 177.8 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1f7a156-74d9-479e-95be-11d043a50fc1")
-	)
-	(wire
-		(pts
 			(xy 110.49 91.44) (xy 110.49 97.79)
 		)
 		(stroke
@@ -3018,7 +2998,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 95.25) (xy 170.18 92.71)
+			(xy 170.18 95.25) (xy 170.18 90.805)
 		)
 		(stroke
 			(width 0)
@@ -3139,7 +3119,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 85.09) (xy 170.18 83.82)
+			(xy 170.18 81.915) (xy 170.18 80.645)
 		)
 		(stroke
 			(width 0)
@@ -3431,7 +3411,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 170.18 88.9 0)
+		(at 170.18 102.235 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3443,7 +3423,7 @@
 		(fields_autoplaced yes)
 		(uuid "27301174-77d6-415f-b248-c400be927cce")
 		(property "Reference" "C3"
-			(at 173.99 90.1701 0)
+			(at 173.99 103.5051 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3454,7 +3434,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 173.99 87.6301 0)
+			(at 173.99 100.9651 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3464,8 +3444,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 171.1452 85.09 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 171.1452 98.425 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +3456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 88.9 0)
+			(at 170.18 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3487,7 +3467,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 170.18 88.9 0)
+			(at 170.18 102.235 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3505,7 @@
 		(dnp no)
 		(uuid "2971eb97-39ba-4d9b-a94f-daeb40444005")
 		(property "Reference" "R3"
-			(at 164.084 92.71 90)
+			(at 163.83 93.345 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3535,7 +3515,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 163.83 90.932 90)
+			(at 165.1 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4143,7 +4123,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 170.18 83.82 0)
+		(at 170.18 80.645 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4154,7 +4134,7 @@
 		(dnp no)
 		(uuid "5afb6afc-cb46-4b67-b856-430d2878406b")
 		(property "Reference" "#PWR079"
-			(at 170.18 77.47 0)
+			(at 170.18 74.295 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,7 +4145,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 79.756 0)
+			(at 170.18 76.581 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4175,7 +4155,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 83.82 0)
+			(at 170.18 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4186,7 +4166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 83.82 0)
+			(at 170.18 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4197,7 +4177,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 170.18 83.82 0)
+			(at 170.18 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,7 +4647,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 170.18 102.235 270)
+		(at 170.18 85.725 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4677,7 +4657,7 @@
 		(dnp no)
 		(uuid "898c5543-8edb-45af-a18f-2302d6683b34")
 		(property "Reference" "D11"
-			(at 173.355 102.235 0)
+			(at 173.99 85.725 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4687,7 +4667,7 @@
 			)
 		)
 		(property "Value" "STS321033B401"
-			(at 173.355 102.235 0)
+			(at 173.355 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4698,7 +4678,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 170.18 102.235 0)
+			(at 170.18 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4709,7 +4689,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-sts321xxxbxx1-tvs-diode-esd-suppressor-data-sheet.pdf"
-			(at 170.18 102.235 0)
+			(at 170.18 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4720,7 +4700,7 @@
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 170.18 102.235 0)
+			(at 170.18 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4836,7 +4816,7 @@
 		(dnp no)
 		(uuid "a280f21b-e387-4018-b53f-5eb433e61cac")
 		(property "Reference" "C2"
-			(at 116.586 91.948 90)
+			(at 116.84 89.535 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4846,7 +4826,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 117.856 89.916 90)
+			(at 118.745 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5075,7 +5055,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Probe")
-		(at 179.07 102.87 0)
+		(at 175.895 90.805 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5085,7 +5065,7 @@
 		(dnp no)
 		(uuid "afbc4266-66bb-4fd4-b7ad-76185d08120d")
 		(property "Reference" "TP6"
-			(at 178.054 104.902 0)
+			(at 174.879 92.837 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5096,7 +5076,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 167.64 102.87 0)
+			(at 164.465 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,7 +5088,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 184.15 102.87 0)
+			(at 180.975 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5119,7 +5099,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 102.87 0)
+			(at 180.975 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5110,7 @@
 			)
 		)
 		(property "Description" "test point (alternative probe-style design)"
-			(at 179.07 102.87 0)
+			(at 175.895 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

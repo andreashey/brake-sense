@@ -3930,7 +3930,7 @@
 				)
 			)
 		)
-		(property "Value" "33uF"
+		(property "Value" "47uF"
 			(at 176.2125 61.0235 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4009,7 +4009,7 @@
 				)
 			)
 		)
-		(property "Value" "33uF"
+		(property "Value" "47uF"
 			(at 164.7825 61.0235 0)
 			(show_name no)
 			(do_not_autoplace no)
